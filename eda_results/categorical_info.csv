@@ -1,0 +1,130 @@
+,Column,Unique Values,Example
+8,Neighborhood,25,"<StringArray>
+['CollgCr', 'Veenker', 'Crawfor']
+Length: 3, dtype: str"
+16,Exterior2nd,16,"<StringArray>
+['VinylSd', 'MetalSd', 'Wd Shng']
+Length: 3, dtype: str"
+15,Exterior1st,15,"<StringArray>
+['VinylSd', 'MetalSd', 'Wd Sdng']
+Length: 3, dtype: str"
+41,SaleType,9,"<StringArray>
+['WD', 'New', 'COD']
+Length: 3, dtype: str"
+9,Condition1,9,"<StringArray>
+['Norm', 'Feedr', 'PosN']
+Length: 3, dtype: str"
+10,Condition2,8,"<StringArray>
+['Norm', 'Artery', 'RRNn']
+Length: 3, dtype: str"
+12,HouseStyle,8,"<StringArray>
+['2Story', '1Story', '1.5Fin']
+Length: 3, dtype: str"
+14,RoofMatl,8,"<StringArray>
+['CompShg', 'WdShngl', 'Metal']
+Length: 3, dtype: str"
+31,Functional,7,"<StringArray>
+['Typ', 'Min1', 'Maj1']
+Length: 3, dtype: str"
+25,BsmtFinType2,6,"<StringArray>
+['Unf', 'BLQ', 'ALQ']
+Length: 3, dtype: str"
+26,Heating,6,"<StringArray>
+['GasA', 'GasW', 'Grav']
+Length: 3, dtype: str"
+13,RoofStyle,6,"<StringArray>
+['Gable', 'Hip', 'Gambrel']
+Length: 3, dtype: str"
+42,SaleCondition,6,"<StringArray>
+['Normal', 'Abnorml', 'Partial']
+Length: 3, dtype: str"
+24,BsmtFinType1,6,"<StringArray>
+['GLQ', 'ALQ', 'Unf']
+Length: 3, dtype: str"
+33,GarageType,6,"<StringArray>
+['Attchd', 'Detchd', 'BuiltIn']
+Length: 3, dtype: str"
+20,Foundation,6,"<StringArray>
+['PConc', 'CBlock', 'BrkTil']
+Length: 3, dtype: str"
+29,Electrical,5,"<StringArray>
+['SBrkr', 'FuseF', 'FuseA']
+Length: 3, dtype: str"
+32,FireplaceQu,5,"<StringArray>
+['TA', 'Gd', 'Fa']
+Length: 3, dtype: str"
+27,HeatingQC,5,"<StringArray>
+['Ex', 'Gd', 'TA']
+Length: 3, dtype: str"
+35,GarageQual,5,"<StringArray>
+['TA', 'Fa', 'Gd']
+Length: 3, dtype: str"
+36,GarageCond,5,"<StringArray>
+['TA', 'Fa', 'Gd']
+Length: 3, dtype: str"
+0,MSZoning,5,"<StringArray>
+['RL', 'RM', 'C (all)']
+Length: 3, dtype: str"
+6,LotConfig,5,"<StringArray>
+['Inside', 'FR2', 'Corner']
+Length: 3, dtype: str"
+19,ExterCond,5,"<StringArray>
+['TA', 'Gd', 'Fa']
+Length: 3, dtype: str"
+11,BldgType,5,"<StringArray>
+['1Fam', '2fmCon', 'Duplex']
+Length: 3, dtype: str"
+23,BsmtExposure,4,"<StringArray>
+['No', 'Gd', 'Mn']
+Length: 3, dtype: str"
+40,MiscFeature,4,"<StringArray>
+['Shed', 'Gar2', 'Othr']
+Length: 3, dtype: str"
+39,Fence,4,"<StringArray>
+['MnPrv', 'GdWo', 'GdPrv']
+Length: 3, dtype: str"
+3,LotShape,4,"<StringArray>
+['Reg', 'IR1', 'IR2']
+Length: 3, dtype: str"
+4,LandContour,4,"<StringArray>
+['Lvl', 'Bnk', 'Low']
+Length: 3, dtype: str"
+22,BsmtCond,4,"<StringArray>
+['TA', 'Gd', 'Fa']
+Length: 3, dtype: str"
+30,KitchenQual,4,"<StringArray>
+['Gd', 'TA', 'Ex']
+Length: 3, dtype: str"
+18,ExterQual,4,"<StringArray>
+['Gd', 'TA', 'Ex']
+Length: 3, dtype: str"
+21,BsmtQual,4,"<StringArray>
+['Gd', 'TA', 'Ex']
+Length: 3, dtype: str"
+7,LandSlope,3,"<StringArray>
+['Gtl', 'Mod', 'Sev']
+Length: 3, dtype: str"
+34,GarageFinish,3,"<StringArray>
+['RFn', 'Unf', 'Fin']
+Length: 3, dtype: str"
+17,MasVnrType,3,"<StringArray>
+['BrkFace', 'Stone', 'BrkCmn']
+Length: 3, dtype: str"
+37,PavedDrive,3,"<StringArray>
+['Y', 'N', 'P']
+Length: 3, dtype: str"
+38,PoolQC,3,"<StringArray>
+['Ex', 'Fa', 'Gd']
+Length: 3, dtype: str"
+5,Utilities,2,"<StringArray>
+['AllPub', 'NoSeWa']
+Length: 2, dtype: str"
+28,CentralAir,2,"<StringArray>
+['Y', 'N']
+Length: 2, dtype: str"
+1,Street,2,"<StringArray>
+['Pave', 'Grvl']
+Length: 2, dtype: str"
+2,Alley,2,"<StringArray>
+['Grvl', 'Pave']
+Length: 2, dtype: str"
